@@ -78,18 +78,6 @@ darsh = {
 <tr>
 <td width="50%" valign="top">
 
-**[React-Github-Agent](https://github.com/Darsh-Nandu/React-Github-Agent)**
-
-Production-ready autonomous agent managing GitHub repos via LangGraph ReAct loop, FastMCP tools, and dual memory (Mem0 + LangGraph).
-
-![LangGraph](https://img.shields.io/badge/LangGraph-FF6B35?style=flat-square)
-![FastMCP](https://img.shields.io/badge/FastMCP-6C63FF?style=flat-square)
-![Mem0](https://img.shields.io/badge/Mem0-FF6B6B?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
 **[Blog-Writing-Agent](https://github.com/Darsh-Nandu/Blog-Writing-Agent)**
 
 Agentic blog pipeline with real-time web research, citation grounding, and parallel section writing - across 3 progressive versions.
@@ -99,8 +87,6 @@ Agentic blog pipeline with real-time web research, citation grounding, and paral
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[groq-cli-agent](https://github.com/Darsh-Nandu/groq-cli-agent)**
@@ -111,6 +97,8 @@ TypeScript CLI AI agent powered by Groq that interacts with the filesystem using
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[ai-failover](https://github.com/Darsh-Nandu/ai-failover)**
@@ -121,6 +109,7 @@ Demand-aware AI API router that automatically switches to a backup provider when
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 </td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -132,17 +121,6 @@ Demand-aware AI API router that automatically switches to a backup provider when
 <tr>
 <td width="50%" valign="top">
 
-**[DeepSeek-From-Scratch](https://github.com/Darsh-Nandu/DeepSeek-From-Scratch)**
-
-Modular DeepSeek LLM architecture - Byte-level BPE tokenization, Multi-Head Latent Attention (MLA), and Mixture-of-Experts (MoE).
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![MLA](https://img.shields.io/badge/MLA-6C63FF?style=flat-square)
-![MoE](https://img.shields.io/badge/MoE-FF6B6B?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
 **[MiniGPT](https://github.com/Darsh-Nandu/MiniGPT-Character-Level-Language-Model-from-Scratch)**
 
 Decoder-only GPT Transformer from scratch - multi-head causal self-attention, positional embeddings, autoregressive generation. Zero HuggingFace.
@@ -151,8 +129,6 @@ Decoder-only GPT Transformer from scratch - multi-head causal self-attention, po
 ![Transformer](https://img.shields.io/badge/Transformer-6C63FF?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[LoRA-From-Scratch](https://github.com/Darsh-Nandu/Low-Rank-Adaptation-From-Scratch)**
@@ -163,6 +139,8 @@ Clean PyTorch LoRA implementation - understanding how low-rank weight updates en
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 **[Knowledge-Distillation](https://github.com/Darsh-Nandu/Knowledge-Distillation-PyTorch)**
@@ -173,8 +151,6 @@ Isolates the pure effect of distillation - teacher-guided student vs hard-label 
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[systems-from-scratch](https://github.com/Darsh-Nandu/systems-from-scratch)**
@@ -184,7 +160,6 @@ Hands-on journey through real software internals - memory allocators, shells, in
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -215,19 +190,6 @@ Deep semantic activation analysis for PyTorch/HuggingFace models - probe any lay
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[guardrails](https://github.com/Darsh-Nandu/guardrails)**
-
-Production-style LLM safety pipeline - regex filters, ML toxicity classifiers, prompt injection detection, and output scanning. Inspired by Anthropic, OpenAI & Meta.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Safety](https://img.shields.io/badge/LLM_Safety-FF6B6B?style=flat-square)
-
-</td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 

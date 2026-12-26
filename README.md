@@ -89,18 +89,6 @@ Agentic blog pipeline with real-time web research, citation grounding, and paral
 </td>
 <td width="50%" valign="top">
 
-**[groq-cli-agent](https://github.com/Darsh-Nandu/groq-cli-agent)**
-
-TypeScript CLI AI agent powered by Groq that interacts with the filesystem using natural language commands.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 **[ai-failover](https://github.com/Darsh-Nandu/ai-failover)**
 
 Demand-aware AI API router that automatically switches to a backup provider when traffic exceeds threshold - inspired by Gemini's high-demand behaviour.
@@ -109,7 +97,6 @@ Demand-aware AI API router that automatically switches to a backup provider when
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -151,15 +138,7 @@ Isolates the pure effect of distillation - teacher-guided student vs hard-label 
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 </td>
-<td width="50%" valign="top">
-
-**[systems-from-scratch](https://github.com/Darsh-Nandu/systems-from-scratch)**
-
-Hands-on journey through real software internals - memory allocators, shells, interpreters, emulators, and quantum algorithms.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 

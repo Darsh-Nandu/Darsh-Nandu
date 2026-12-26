@@ -12,7 +12,7 @@
 
 [![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90_Portfolio-darsh--nandu.github.io-6C63FF?style=for-the-badge&labelColor=ede9fe)](https://darsh-nandu.github.io/)
 &nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/darsh-nandu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darsh-nandu-072a39373)
 &nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Darsh-Nandu)
 &nbsp;
@@ -91,10 +91,10 @@ Agentic blog pipeline with real-time web research, citation grounding, and paral
 
 **[ai-failover](https://github.com/Darsh-Nandu/ai-failover)**
 
-Demand-aware AI API router that automatically switches to a backup provider when traffic exceeds threshold - inspired by Gemini's high-demand behaviour.
+Small Node.js router for AI APIs that switches to a fallback key when traffic is high or the primary key fails. The [live demo](https://darsh-nandu.github.io/ai-failover/) works without API keys.
 
 ![Routing](https://img.shields.io/badge/API_Routing-FF6B6B?style=flat-square)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 
 </td>
 </tr>
@@ -180,18 +180,6 @@ Deep semantic activation analysis for PyTorch/HuggingFace models - probe any lay
 <tr>
 <td width="50%" valign="top">
 
-**[neural-gateway](https://github.com/Darsh-Nandu/neural-gateway)**
-
-Production-grade LLM inference platform - BullMQ job queue, SSE token streaming, RAG pipeline (Qdrant + Gemini embeddings), and JWT auth.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-6C63FF?style=flat-square)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
 **[data-quality-kit](https://github.com/Darsh-Nandu/data-quality-kit)**
 
 Batteries-included dataset quality testing framework - completeness, validity, distributions, label noise, drift, and text quality with unified scoring reports.
@@ -200,8 +188,6 @@ Batteries-included dataset quality testing framework - completeness, validity, d
 ![ML](https://img.shields.io/badge/ML_Tooling-FF6B35?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 **[ts-auth-jwt](https://github.com/Darsh-Nandu/ts-auth-jwt)**
@@ -213,7 +199,6 @@ TypeScript REST API with JWT authentication and role-based authorization using E
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
 

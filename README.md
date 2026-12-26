@@ -80,7 +80,7 @@ darsh = {
 
 **[Blog-Writing-Agent](https://github.com/Darsh-Nandu/Blog-Writing-Agent)**
 
-Agentic blog pipeline with real-time web research, citation grounding, and parallel section writing - across 3 progressive versions.
+LangGraph agent that plans, researches and writes blog posts with sources, and stops for your edits along the way. The [live demo](https://darsh-nandu.github.io/Blog-Writing-Agent/) plays a recorded run.
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-FF6B35?style=flat-square)
 ![Tavily](https://img.shields.io/badge/Tavily-0EA5E9?style=flat-square)

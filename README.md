@@ -91,10 +91,11 @@ LangGraph agent that plans, researches and writes blog posts with sources, and s
 
 **[ai-failover](https://github.com/Darsh-Nandu/ai-failover)**
 
-Small Node.js router for AI APIs that switches to a fallback key when traffic is high or the primary key fails. The [live demo](https://darsh-nandu.github.io/ai-failover/) works without API keys.
+LLM gateway with team budgets, rate limits and automatic failover between cloud providers, Ollama and your own endpoints. The [live demo](https://darsh-nandu.github.io/ai-failover/) runs the real gateway in your browser.
 
-![Routing](https://img.shields.io/badge/API_Routing-FF6B6B?style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
 
 </td>
 </tr>

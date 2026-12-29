@@ -80,7 +80,7 @@ darsh = {
 
 **[Blog-Writing-Agent](https://github.com/Darsh-Nandu/Blog-Writing-Agent)**
 
-LangGraph agent that plans, researches and writes blog posts with sources, and stops for your edits along the way. The [live demo](https://darsh-nandu.github.io/Blog-Writing-Agent/) plays a recorded run.
+LangGraph agent that plans, researches and writes blog posts with sources, and stops for your edits along the way. [Write a post on the live app](https://blog-agent-152-70-79-92.sslip.io), with no account or key.
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-FF6B35?style=flat-square)
 ![Tavily](https://img.shields.io/badge/Tavily-0EA5E9?style=flat-square)

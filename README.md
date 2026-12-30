@@ -91,7 +91,7 @@ LangGraph agent that plans, researches and writes blog posts with sources, and s
 
 **[ai-failover](https://github.com/Darsh-Nandu/ai-failover)**
 
-LLM gateway with team budgets, rate limits and automatic failover between cloud providers, Ollama and your own endpoints. The [live demo](https://darsh-nandu.github.io/ai-failover/) runs the real gateway in your browser.
+LLM gateway with team budgets, rate limits and automatic failover between cloud providers, Ollama and your own endpoints. [Switch a provider off on the live app](https://ai-failover-152-70-79-92.sslip.io) and watch the next one answer, with no account or key.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
